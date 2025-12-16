@@ -1,0 +1,23 @@
+{
+  "name": "policy-driven-task-domain",
+  "version": "1.0.0",
+  "description": "Pure domain layer for policy-driven task management system following DDD and Clean Architecture",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "clean": "rm -rf dist"
+  },
+  "keywords": [
+    "domain-driven-design",
+    "ddd",
+    "clean-architecture",
+    "task-management",
+    "policy-driven"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.3.0"
+  }
+}
